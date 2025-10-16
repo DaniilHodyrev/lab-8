@@ -1,0 +1,9 @@
+s1=input("Введіть слова: ")
+s1=s1.replace(","," ")
+words=s1.split()
+if words:
+    lengths=[len(word) for word in words]
+    min_len=min(lengths)
+    max_len=max(lengths)
+print("Довжина найменшого слова:", min_len)
+print("Довжина найбільшого слова:", max_len)
