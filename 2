@@ -1,0 +1,10 @@
+import random
+alp="абвгґдеєжзийіїклмнопрстуфхцчшщьюя"
+M=int(input("Введіть кількість слів: "))
+N=int(input("Введіть кількість букв: "))
+words=[]
+for i in range(M):
+    word=''.join(random.choice(alp) for M in range(N))
+    words.append(word)
+print(' '.join(words))
+
